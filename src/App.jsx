@@ -1,23 +1,36 @@
-import Footer from "./Footer"
-import Home from "./Home"
-import Navbar from "./Navbar"
-function App() {
+import { Routes, Route } from "react-router-dom";
+import { CartProvider } from "./contxts/CartContext";
+import Navbar from "./components/Navbar";
+import Home from "./Home";
+import About from "./About";
+import Contact from "./Contact";
+import SignUp from "./SignUp";
+import ProductDetail from "./ProductDetail";
+import Cart from "./Cart";
+import Checkout from "./Checkout";
+import Footer from "./components/Footer";
+import "./Css/Style.css";
+
+const App = () => {
   return (
-    <>
-   
-      <h1 >learn React </h1>
-      <h2 className="text-center ">بسم الله الرحمن الرحيم</h2>
-    <Navbar/>
+    <CartProvider>
+      <div className="app-wrapper">
+        <Navbar />
+        <main className="main-content">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/signup" element={<SignUp />} />
+            <Route path="/product/:id" element={<ProductDetail />} />
+            <Route path="/cart" element={<Cart />} />
+            <Route path="/checkout" element={<Checkout />} />
+          </Routes>
+        </main>
+        <Footer />
+      </div>
+    </CartProvider>
+  );
+};
 
-    <Home/>
-    <ul>
-        <li>Hom</li>
-        <li>About</li>
-        <li>Count</li>
-      </ul>
-    <Footer/>
-    </>
-  )
-}
-
-export default App 
+export default App;
