@@ -86,17 +86,7 @@ export const products = [
     reviews: 89,
     description: "عطر فرنسي فاخر بملمس مخملي. أنيق وراقٍ للمناسبات الرسمية."
   },
-  {
-    id: 7,
-    img: "/image/الانيق3.webp",
-    title: "Hines intense",
-    price: 50,
-    category: "oriental",
-    stock: 10,
-    rating: 5,
-    reviews: 15,
-    description: "نسخة خاصة محدودة من عطر Kav Oud بتركيز أعلى."
-  },
+
   {
     id: 7,
     img: "/image/الانيق5.jfif",
